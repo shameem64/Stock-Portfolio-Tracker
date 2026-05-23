@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "AAPL",
+    "shares": 12.0,
+    "cost_per_share": 145.2,
+    "current_price": 308.82
+  },
+  {
+    "symbol": "MSFT",
+    "shares": 8.0,
+    "cost_per_share": 250.1,
+    "current_price": 418.57
+  },
+  {
+    "symbol": "TSLA",
+    "shares": 5.0,
+    "cost_per_share": 720.0,
+    "current_price": 426.01
+  },
+  {
+    "symbol": "GOOG",
+    "shares": 15.0,
+    "cost_per_share": 370.0,
+    "current_price": 379.38
+  },
+  {
+    "symbol": "AMZN",
+    "shares": 20.0,
+    "cost_per_share": 200.0,
+    "current_price": 266.32
+  }
+]
